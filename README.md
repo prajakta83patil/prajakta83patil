@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Prajakta Sahadev Patil! 👋
 
-<!--
-**prajakta83patil/prajakta83patil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at DKTE
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- Currently pursuing Master of Computer Applications (MCA).
+- Interested in Software Development and Web Technologies.
+- Learning and exploring new technologies.
+- Enjoy building practical academic projects and solving programming problems.
+
+## 🛠️ Technical Skills
+
+- **Programming Languages:** Java, JavaScript
+- **Web Technologies:** HTML, CSS, React.js
+- **Backend Development:** Spring Boot
+- **Database:** PostgreSQL, SQL
+- **Computer Science:** DBMS, Data Structures and Algorithms (DSA) using Java
+
+## 🚀 Academic Projects
+
+- **Dora – AI Voice Assistant:** BCA Mini Project
+- **Clinical Laboratory Management System:** BCA Major Project
+- **ExamEase – Online Examination System:** MCA Project (Ongoing)
+
+## 🎓 Education
+
+- MCA – DKTE (Pursuing)
+- BCA – CGPA 7.84 (Grade A)
+
+## 🎯 Areas of Interest
+
+- Software Development
+- Java Development
+- Web Development
+- Database Management
+- Problem Solving
